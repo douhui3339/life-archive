@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="个人成长经历与科研档案。">
+  <meta name="theme-color" content="#f5f5f0">
+  <title>岁月之间 — Life Archive</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo-data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="Life Archive home"><span class="brand-symbol">L<span>.</span></span><span class="brand-text"><strong data-i18n="brand">岁月之间</strong><small>LIFE ARCHIVE</small></span></a>
+    <nav class="site-nav" id="siteNav" aria-label="Main navigation">
+      <a href="#about" data-i18n="navAbout">关于我</a><a href="#journey" data-i18n="navJourney">成长历程</a><a href="#gallery" data-i18n="navGallery">光影记忆</a><a href="#footprints" data-i18n="navMap">人生足迹</a><a href="#journal" data-i18n="navJournal">随笔</a><a href="#research" data-i18n="navResearch">科研成果</a>
+    </nav>
+    <div class="header-actions">
+      <button class="plain-button language-toggle" id="langToggle" aria-label="Switch language">EN</button>
+      <button class="icon-button" id="themeToggle" aria-label="切换深色模式" title="切换深色模式"><span id="themeIcon">☾</span></button>
+      <button class="admin-link" id="adminOpen" data-i18n="admin">本地试改</button>
+      <button class="icon-button menu-button" id="menuToggle" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" aria-labelledby="heroTitle">
+      <div class="hero-visual">
+        <div class="hero-copy">
+          <span class="eyebrow hero-eyebrow" data-i18n="heroEyebrow">一份关于成长的私人档案</span>
+          <h1 id="heroTitle"><span data-i18n="heroTitle1">走过的路，</span><span class="hero-accent" data-i18n="heroTitle2">成为了我。</span></h1>
+          <p id="heroBio"></p>
+          <a class="button light-button" href="#journey"><span data-i18n="explore">探索我的旅程</span><span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="hero-bottom"><span id="heroName"></span><span class="hero-photo-label" data-i18n="photoPlaceholder">示意影像 · 等待真实故事</span></div>
+      </div>
+      <div class="status-strip"><span><i></i><span data-i18n="previewNotice">公开演示版 · 全部虚构资料</span></span><a href="#guestbook" data-i18n="leaveMessage">留下一句话 ↗</a></div>
+    </section>
+
+    <section class="section wrap about-section" id="about" aria-labelledby="aboutTitle">
+      <div class="section-head"><div><span class="eyebrow">ABOUT ME</span><h2 id="aboutTitle" data-i18n="aboutTitle">关于我</h2></div><p data-i18n="aboutIntro">一个虚构人物的完整成长档案，等待真实故事替换。</p></div>
+      <div class="profile-layout">
+        <article class="profile-story"><span class="eyebrow" data-i18n="fictionLabel">虚构人物 / FICTIONAL PROFILE</span><h3 id="profileName"></h3><p class="profile-role" id="profileRole"></p><p class="profile-about" id="profileAbout"></p><blockquote class="profile-motto"><span aria-hidden="true">“</span><p id="profileMotto"></p></blockquote></article>
+        <dl class="profile-facts" aria-label="Profile details" id="profileFacts"></dl>
+      </div>
+    </section>
+    <section class="section wrap" id="journey">
+      <div class="section-head"><div><span class="eyebrow" data-i18n="journeyLabel">THE JOURNEY</span><h2 data-i18n="journeyTitle">成长历程</h2></div><p data-i18n="journeyIntro">每一段时间，都留下了不同的自己。</p></div>
+      <div class="timeline-shell">
+        <div class="timeline-filters" id="timelineFilters" role="group" aria-label="Timeline filters"></div>
+        <div class="timeline-layout"><div id="timelineList" class="timeline-list"></div><article class="timeline-feature" id="timelineFeature"></article></div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="gallery">
+      <div class="section-head"><div><span class="eyebrow">MEMORIES</span><h2 data-i18n="galleryTitle">光影记忆</h2></div><p data-i18n="galleryIntro">用画面收藏那些不该被遗忘的瞬间。</p></div>
+      <div class="gallery-bar"><div id="galleryFilters" class="filter-row"></div><span class="muted" id="galleryCount"></span></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section class="section wrap" id="footprints">
+      <div class="section-head"><div><span class="eyebrow">PLACES & PATHS</span><h2 data-i18n="mapTitle">人生足迹</h2></div><p data-i18n="mapIntro">在一座座城市之间，记录新的开始。</p></div>
+      <div class="map-layout"><div class="map-stage" id="mapStage"><div class="map-grid"></div><div class="map-land land-one"></div><div class="map-land land-two"></div><div class="map-land land-three"></div><div class="map-land land-four"></div><span class="map-caption" data-i18n="mapSchematic">示意地图 · 示例地点</span><div class="map-compass"><span>↑</span>N</div><div id="mapPins"></div><span class="map-scale">SCHEMATIC</span></div><div class="map-details"><div class="map-current" id="mapCurrent"></div><div class="map-list" id="mapList"></div></div></div>
+    </section>
+
+    <section class="section wrap video-section" id="film">
+      <div class="section-head"><div><span class="eyebrow">IN MOTION</span><h2 data-i18n="filmTitle">动态记忆</h2></div><p data-i18n="filmIntro">让那些片段，有声音，也有时间。</p></div>
+      <article class="film-card"><div class="film-poster" id="filmPoster"><button class="play-button" id="playFilm" aria-label="Play video">▶</button></div><div class="film-text"><span class="eyebrow" data-i18n="filmTag">GROWTH FILM</span><h3 id="filmName"></h3><p id="filmDescription"></p><button class="text-action" id="videoAction"><span data-i18n="playVideo">查看视频</span> ↗</button></div></article>
+    </section>
+
+    <section class="section wrap" id="journal">
+      <div class="section-head"><div><span class="eyebrow">JOURNAL</span><h2 data-i18n="journalTitle">人生随笔</h2></div><p data-i18n="journalIntro">关于生活、学习和不断改变的理解。</p></div>
+      <div id="journalGrid" class="journal-grid"></div>
+    </section>
+
+    <section class="section research-section" id="research"><div class="wrap research-inner">
+      <div class="section-head"><div><span class="eyebrow">ACADEMIC WORK</span><h2 data-i18n="researchTitle">科研成果</h2></div><p data-i18n="researchIntro">以求知为起点，以探索为方向。</p></div>
+      <div class="research-layout"><div class="research-image photo photo-2"><span class="research-image-tag" data-i18n="researchTag">自然地理 · 空间信息研究</span></div><div id="researchList" class="research-list"></div></div>
+    </div></section>
+
+    <section class="section wrap" id="guestbook"><div class="section-head"><div><span class="eyebrow">GUESTBOOK</span><h2 data-i18n="guestTitle">访客留言</h2></div><p data-i18n="guestIntro">无论是偶然到访，还是久别重逢，都欢迎留下印记。</p></div><div class="guest-layout"><form id="guestForm" class="guest-form"><label for="guestName" data-i18n="nameLabel">称呼</label><input id="guestName" required maxlength="30" placeholder="你的名字"><label for="guestMessage" data-i18n="messageLabel">留言</label><textarea id="guestMessage" required maxlength="250" rows="4" placeholder="想说的话……"></textarea><div class="guest-form-bottom"><span id="messageCount">0 / 250</span><button class="button dark-button" type="submit"><span data-i18n="sendMessage">提交留言</span> ↗</button></div><div id="guestStatus" class="form-status" role="status"></div><p class="local-note" data-i18n="guestLocalNote">演示阶段：留言仅保存在当前浏览器，尚未向其他访客同步。</p></form><div id="guestList" class="guest-list"></div></div></section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><a href="#top" class="brand footer-brand"><span class="brand-symbol">L<span>.</span></span><span class="brand-text"><strong data-i18n="brand">岁月之间</strong><small>LIFE ARCHIVE</small></span></a><span id="footerName"></span><a href="#top" data-i18n="backTop">返回顶部 ↑</a></div></footer>
+  <dialog id="contentDialog" class="content-dialog"><button class="dialog-close" aria-label="Close">×</button><div id="contentDialogBody"></div></dialog>
+  <dialog id="adminDialog" class="admin-dialog"><div class="admin-heading"><div><span class="eyebrow">LIFE ARCHIVE / LOCAL STUDIO</span><h2 data-i18n="adminTitle">内容管理</h2><p data-i18n="adminNotice">本地编辑演示 · 无账号验证 · 修改仅保存在当前浏览器</p></div><button class="dialog-close" aria-label="Close">×</button></div><div id="adminTabs" class="admin-tabs"></div><div id="adminBody" class="admin-body"></div><div class="admin-footer"><button id="exportData" class="secondary-button" data-i18n="exportData">导出内容</button><label class="secondary-button import-label"><span data-i18n="importData">导入内容</span><input id="importData" type="file" accept="application/json,.json" hidden></label><button id="resetData" class="secondary-button danger" data-i18n="resetData">恢复示例</button></div></dialog>
+  <div class="toast" id="toast" role="status"></div>
+</body>
+</html>
